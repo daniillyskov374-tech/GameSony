@@ -1,0 +1,5 @@
+{
+  "name": "GameSony Store",
+  "description": "An online store for purchasing PlayStation games and subscriptions in P2/P3 format, allowing users to browse, search, and manage a shopping cart.",
+  "requestFramePermissions": []
+}
